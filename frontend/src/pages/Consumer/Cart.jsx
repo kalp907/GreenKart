@@ -29,7 +29,7 @@ const Cart = () => {
 
     const handleDelete = async (cartId) => {
         await deleteFromCart(cartId);
-        toast("Item deleted from the Cart");
+        toast.error("Item deleted from the Cart");
         fetchCartItems();
     }
 
